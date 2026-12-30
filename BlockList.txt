@@ -71,3 +71,10 @@ ios-hack.icu
 p55abnw2pnsz0bo.icu
 1y69gy2mdzaltz1.icu
 gm38duxoihbmy5o.icu
+statsig.anthropic.com
+statsig.com
+o1158394.ingest.us.sentry.io
+sentry.io
+cdn.growthbook.io
+analytics.segment.com
+datadoghq.com
